@@ -8,8 +8,8 @@
                                                                         "Length":  1132
                                                                     },
     "GAME_FOLDER/mods/data/localization/giroflexVSL//english.ini":  {
-                                                                        "LastWriteTime":  639335056370714289,
-                                                                        "Length":  3422
+                                                                        "LastWriteTime":  639335087110030790,
+                                                                        "Length":  3456
                                                                     },
     "GAME_FOLDER/mods/data/giroflexVSL/audios//vehicles/police_cars/siren2.wav":  {
                                                                                       "LastWriteTime":  639335011868972271,
@@ -28,8 +28,8 @@
                                                                         "Length":  1647
                                                                     },
     "libs/armeabi-v7a/libGiroflexVSL.so":  {
-                                               "LastWriteTime":  639335069264697533,
-                                               "Length":  1736184
+                                               "LastWriteTime":  639335092459927332,
+                                               "Length":  1737260
                                            },
     "GAME_FOLDER/mods/data/giroflexVSL/audios//vehicles/police_cars/siren1.wav":  {
                                                                                       "LastWriteTime":  639335011868826789,
@@ -68,8 +68,8 @@
                                                                  "Length":  9038
                                                              },
     "libs/arm64-v8a/libGiroflexVSL_64.so":  {
-                                                "LastWriteTime":  639335069282005882,
-                                                "Length":  2644872
+                                                "LastWriteTime":  639335092460077302,
+                                                "Length":  2646768
                                             },
     "GAME_FOLDER/mods/data/giroflexVSL/assets//panel/gtxd6.png":  {
                                                                       "LastWriteTime":  639335043812214666,
@@ -204,8 +204,8 @@
                                                                         "Length":  963
                                                                     },
     "GAME_FOLDER/mods/data/localization/giroflexVSL//portuguese-br.ini":  {
-                                                                              "LastWriteTime":  639335056370854299,
-                                                                              "Length":  3532
+                                                                              "LastWriteTime":  639335087109996126,
+                                                                              "Length":  3568
                                                                           },
     "GAME_FOLDER/mods/data/giroflexVSL/vehicles//523.json":  {
                                                                  "LastWriteTime":  639335011874964037,
@@ -263,6 +263,10 @@
                                                                  "LastWriteTime":  639335011875304037,
                                                                  "Length":  9037
                                                              },
+    "GAME_FOLDER/mods/data/giroflexVSL/assets//cellphone_icon.png":  {
+                                                                         "LastWriteTime":  639335087110408658,
+                                                                         "Length":  4277
+                                                                     },
     "GAME_FOLDER/mods/data/giroflexVSL/patterns//11_lights-6.json":  {
                                                                          "LastWriteTime":  639335011870382275,
                                                                          "Length":  843
@@ -320,8 +324,8 @@
                                                                         "Length":  177
                                                                     },
     "GAME_FOLDER/mods/data/localization/giroflexVSL//indonesian.ini":  {
-                                                                           "LastWriteTime":  639335056370794294,
-                                                                           "Length":  3422
+                                                                           "LastWriteTime":  639335087110119852,
+                                                                           "Length":  3456
                                                                        },
     "GAME_FOLDER/mods/data/giroflexVSL/patterns//4_lights-2.json":  {
                                                                         "LastWriteTime":  639335011871884045,
@@ -340,8 +344,8 @@
                                                                  "Length":  5812
                                                              },
     "GAME_FOLDER/mods/data/localization/giroflexVSL//spanish.ini":  {
-                                                                        "LastWriteTime":  639335056370924317,
-                                                                        "Length":  3422
+                                                                        "LastWriteTime":  639335087110079839,
+                                                                        "Length":  3456
                                                                     },
     "GAME_FOLDER/mods/data/giroflexVSL/audios//vehicles/emergency/siren2.wav":  {
                                                                                     "LastWriteTime":  639335011868491487,

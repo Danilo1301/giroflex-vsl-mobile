@@ -1,133 +1,93 @@
-# Giroflex VSL (VehicleSirenLights)
+# Giroflex VSL
 
-<h1>Tested APKs</h1>
+[Versão em português](README.md)
 
-* GTASA 2.00 AML 1.2.1 FLA 7.2
-* SAMP Mobile Alyn v2
-  * NOTE: you must use SAUtils 1.3.1
-* SAMP Mobile Alyn v11.0
-  * NOTE: you must go to options, and change 'SAMP-Version' to 'Old'
-  * you must use SAUtils 1.3.1
-* SAMP Mobile Alyn v11.6
-  * NOTE: you must go to options, and change 'SAMP-Version' to 'Old'
-  * you must use SAUtils 1.3.1
-* SAMP Mobile Alyn v13.1
-  * NOTE: it's not compatible with SAUtils (only version 1.1)
+Police lightbar and siren mod for GTA San Andreas Mobile, 32 and 64 bits.
 
-<h1>Install</h1>
+## Required libs
 
-## Required libs (download separatedly)
-  * Menu VSL (https://github.com/Danilo1301/GTASA_libMenuVSL)
+Before installing the mod, you need [AML (AndroidModLoader)](https://github.com/RusJJ/AndroidModLoader) in your game and the mods below.
 
-## Required libs (comes with the .zip)
-  * AML (https://github.com/RusJJ/AndroidModLoader)
-  * SAUtils (https://github.com/AndroidModLoader/SAUtils)
-  * CLEO Mod (https://github.com/AndroidModLoader/GTA_CLEOMod)
-  * BASS Mod (https://github.com/AndroidModLoader/BASSMod)
+### MenuSZK (libmenuSZK), recommended version 2.1.3
+Required. Provides the menus, widgets and sounds.
+Github: https://github.com/Danilo1301/menu-szk/releases
 
-1. Download the **GiroflexVSL-0.0.0__en.zip** file in [Releases](https://github.com/Danilo1301/GTASA_libGiroflex/releases)
-2. Open the folder "1. required libs" and copy the "mods" folder to your "mods" folder (in com.rockstargames.gtasa/mods)
-3. Open the folder "2. inside game folder", copy the folders "mods" and "configs" and paste it in your game folder (in com.rockstargames.gtasa)
-4. Open the folder "3. inside CLEO" and copy the files "GiroflexVSL.csa" and "GiroflexVSL.fxt" to your game folder (in com.rockstargames.gtasa)
-5. OPTIONAL: Open the folder "optional lib (for audio playing)" and copy the "mods" folder to your "mods" folder (in com.rockstargames.gtasa/mods)
-6. Install the mod textures inside the 'txd.txt' using 'TXD Tool' (Tutorials below)
+### BASS Mod (libBASSMod.so), recommended version 1.0.0.0
+Needed for sound (sirens, horn and radio).
+Github: https://github.com/AndroidModLoader/BASSMod/releases
 
-<h1>How to use</h1>
+### SA Utils (libSAUtils.so), recommended version 1.6
+Optional. Adds the menu position edit mode to the game options.
+Available on the AML Discord
 
-* Press the 'imaginary buttons' 5 and 6 ([example](https://imgur.com/gA8Lfvt)) for 0.5s to turn lights on/off
-* Press the 'imaginary buttons' 5 and 6 ([example](https://imgur.com/gA8Lfvt)) for 1s to open the editing menu
-* Panel: press the 'imaginary buttons' 5 and 9 ([example](https://imgur.com/LLddMfg)) for 0.5s
+Since version 4.0.0 the mod **no longer needs CLEO**.
 
-<h1>Tutorials</h1>
+## How to install
 
-* Installing the giroflex mod: https://youtu.be/4mq7lfXUUfY
-* Installing the folder "Mute original siren": https://www.youtube.com/watch?v=GdR_3ZIc_6Y
+1. Download the mod .zip from [Releases](https://github.com/Danilo1301/giroflex-vsl-mobile/releases)
+2. Inside the .zip, copy the `com.rockstargames.gtasa` folder to where your data is (`Android/data/`, for example)
 
-<br>
+### Updating from an old version
 
-* Installing the textures of the audio panel: https://youtu.be/ghzIKrxtvx4
-* Installing the retangular lights textures: https://youtu.be/A9JWQilIvYI
+1. Delete `GiroflexVSL.csa` and `GiroflexVSL.fxt` (in the game folder, in `cleo/` or in `/storage/emulated/0/cleo/sa/`)
+2. Your configs in `configs/giroflexVSL` are copied automatically to `mods/data/giroflexVSL` the first time the game starts. The copy does not overwrite files that already exist there, so a vehicle or pattern that also comes in the .zip keeps the .zip version. If you had changed any of them, copy yours over it.
 
-<br>
+## How to use
 
-* Adding/replacing siren sounds: https://youtu.be/vYm1lYQIGvk
-* Installing GTA SA 2.00 with original data: https://youtu.be/wT4N_NAYFOI
-* How to create a flash pattern: https://youtu.be/KZkaiiXhtLU
-* How to convert .INI files to .JSON: https://youtu.be/p_R810KUDb4
+Get in a vehicle.
 
-<h1>Tutorials (Adapting)</h1>
+- **Mod menu**: open it from the cellphone (swipe from top to bottom) and tap "Giroflex setup"
+- **Lights on/off**: hold the "imaginary buttons" 5 and 6 ([example](https://imgur.com/gA8Lfvt)) for 0.5s
+- **Audio panel**: hold buttons 5 and 9 ([example](https://imgur.com/LLddMfg)) for 0.5s
 
-* Adapting a police vehicle (light textures): https://youtu.be/UXQQKfLok-o
-* Replacing the lightbar (3D model and lights): https://www.youtube.com/watch?v=j9s96eCaT-A
-* Adapting the LEDs of a lightbar: https://www.youtube.com/watch?v=dmh9EBN-c0o
+## Extras (`(optional)` folder in the .zip)
 
-<h1>Config</h1>
+| File | What it is |
+| --- | --- |
+| `ARQUIVO PARA AS LUZES PARAR DE SUMIR AS VEZES.zip` | fastman92 limit adjuster config, to stop the lights from disappearing sometimes. Copy its `com.rockstargames.gtasa` into yours (back up your `.ini` first) |
+| `example vehicle.zip` | 2 vehicles already adapted. The configs are in `com.rockstargames.gtasa/mods/data`. Do not copy its `.so` libs, they are old |
+| `mute original siren.zip` | `GENRL.osw` with the original siren muted. Back up yours first |
+| `mute original siren (raw audio).zip` | Only the silent audio files, to put into your own `GENRL.osw` |
+| `TEXTURAS NOVAS GIROFLEX (TXD).zip` | Better looking light (corona) textures. Install them in `texdb/txd` with TXD Tool |
 
-Each vehicle has a .ini file where it stores its config<br>
-Those files are located at: GAME_FOLDER/configs/giroflex
+## Mod files
 
-<h1>Issues</h1>
+Everything is in `mods/data/giroflexVSL`:
 
-<h3>Crash with the libBASSMod.so</h3>
+- `vehicles/`: config of each vehicle (`<model id>.json`)
+- `patterns/`: flash patterns
+- `audios/`: sirens, horns and radio (`audios/radio/radio1.wav` or `radio1_NAME.wav`)
 
-Some users have reported crashes with the new libBASSMod (which is for playing audio). If your game is crashing, try removing 'libBASSMod.so' from /mods folder
+## Languages
 
-<h3>Message 'Remove the old giroflex.csa and .fxt'</h3>
+Texts are in `mods/data/localization/giroflexVSL/` (`english.ini`, `portuguese-br.ini`, `spanish.ini`, `indonesian.ini`). The language is the one selected in MenuSZK.
 
-If you see this message it means that there is a file called 'giroflex.csa' is one of the following folders:
+## Troubleshooting
 
-* in the CLEO folder, in: /storage/emulated/0/cleo/sa/giroflex.csa
-* or in the game folder, in: data/com.rockstargames.gtasa/giroflex.csa
+**No sound**: check that `libBASSMod.so` is in the `mods` folder.
 
-You only need to delete this file (giroflex.csa) and the giroflex.fxt
+**Message asking to delete the old script**: delete `GiroflexVSL.csa` at the path shown in the message.
 
-<h3>Mods cleo not showing on menu</h3>
+**Menu out of place**: with SAUtils, turn on the edit mode in Options > Mods Settings.
 
-You just need to go in the game, then "Options" > "Game" and change the "CLEO LOCATION"<br>
+**Tilted lights**: happens with `libJPatch.so` with `PS2CoronaRotation` enabled. Set `PS2CoronaRotation=0` in its .ini.
 
-* OLD CLEO - com.rockstargames.gtasa/ mod.csi
-* OLD CLEO (+CLEO) - com.rockstargames.gtasa/cleo/ mod.csi
-* ../FILES/CLEO - com.rockstargames.gtasa/files/cleo/ mod.csi
-* CLEO 2.0.1 - storage/emulated/0/cleo/sa/ mod.csi
+## Adaptation tutorials
 
-(Don't forget to restart the game to apply the changes)
+Recorded with earlier versions of the mod, so some folders and menus may look different.
 
-<h3>Menu too much to the left</h3>
+- Adapting a police vehicle (light textures): https://youtu.be/UXQQKfLok-o
+- Replacing the lightbar (3D model and lights): https://www.youtube.com/watch?v=j9s96eCaT-A
+- Adapting the LEDs of a lightbar: https://www.youtube.com/watch?v=dmh9EBN-c0o
+- How to create a flash pattern: https://youtu.be/KZkaiiXhtLU
 
-To change the menu's position, you need to enable the edit mode in: "Options" > "Mods Settings" > "Giroflex VSL - Edit mode"
+## Links
 
-<h3>Bent lights / Lights rotated to the side by a little</h3>
+- [Changelog](docs/CHANGELOG.md) (in Portuguese)
+- [Discord](https://discord.gg/mkCDRf4zJA)
 
-This happens when you use libJPatch.so with 'PS2CoronaRotation' enabled. To disable you have to go to your configs, in the .ini file, go the where this option is located and change it to 0 (PS2CoronaRotation=0)
+## Credits
 
-<h1>Discord</h1>
-
-* https://discord.gg/mkCDRf4zJA
-
-<h1>Lib versions</h1>
-
-For all versions:
-* BASS Mod: 1.0.0.0
-* CLEO Mod: 2.0.1.3
-* AML Headers: 1.1
-
-For SAMP:
-* SAUtils: 1.3.1
-* AML: 1.0.2.2
-
-For GTA SA 2.00
-* SAUtils: 1.6
-* AML: 1.2.1
-
-For GTA SA 2.10
-* Not tested yet
-
-<h1>Credits</h1>
-
-* Mod made using AML (https://github.com/RusJJ/AndroidModLoader)
-
-* Project base used from CLEOMod (https://github.com/AndroidModLoader/GTA_CLEOMod)
-  
-* Siren icon from: https://www.vecteezy.com/vector-art/5728560-alarm-light-siren-solid-icon-vector-illustration-logo-template-suitable-for-many-purposes
-
-* Config icon from: https://www.flaticon.com/free-icon/config_8053573
+- Made with [AML](https://github.com/RusJJ/AndroidModLoader)
+- Project base: [CLEOMod](https://github.com/AndroidModLoader/GTA_CLEOMod)
+- [Siren icon](https://www.vecteezy.com/vector-art/5728560-alarm-light-siren-solid-icon-vector-illustration-logo-template-suitable-for-many-purposes) and [config icon](https://www.flaticon.com/free-icon/config_8053573)
