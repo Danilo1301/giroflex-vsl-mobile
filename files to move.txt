@@ -1,5 +1,10 @@
 # origem (no projeto) > destino (na pasta do jogo no celular)
 # troque SEUMOD pelo LOCAL_MODULE do Android.mk
+
+[move]
 libs/arm64-v8a/libGiroflexVSL_64.so > mods/libGiroflexVSL_64.so
 libs/armeabi-v7a/libGiroflexVSL.so > mods/libGiroflexVSL.so
 GAME_FOLDER/mods > mods
+
+[dont_override]
+giroflexVSL/vehicles
