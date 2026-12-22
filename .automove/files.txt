@@ -1,9 +1,0 @@
-libs/arm64-v8a/libGiroflexVSL_64.so > mods/libGiroflexVSL_64.so
-libs/armeabi-v7a/libGiroflexVSL.so > mods/libGiroflexVSL.so
-GAME_FOLDER/mods/data/localization/giroflexVSL/ > mods/data/localization/giroflexVSL
-GAME_FOLDER/mods/data/giroflexVSL/audios/ > mods/data/giroflexVSL/audios
-GAME_FOLDER/mods/data/giroflexVSL/assets/ > mods/data/giroflexVSL/assets
-
-# Descomente para enviar tambem (SOBRESCREVE o que voce editou no jogo):
-GAME_FOLDER/mods/data/giroflexVSL/patterns/ > mods/data/giroflexVSL/patterns
-GAME_FOLDER/mods/data/giroflexVSL/vehicles/ > mods/data/giroflexVSL/vehicles

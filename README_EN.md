@@ -8,7 +8,7 @@ Emergency lights and siren mod for GTA SA Mobile, 32 and 64 bits.
 
 Before installing the mod, you need [AML (AndroidModLoader)](https://github.com/RusJJ/AndroidModLoader) in your game and the mods below.
 
-### MenuSZK (libmenuSZK), recommended version 2.1.3
+### MenuSZK (libmenuSZK), recommended version 2.2.0
 Required. Provides the menus, widgets and sounds.
 Github: https://github.com/Danilo1301/menu-szk/releases
 
