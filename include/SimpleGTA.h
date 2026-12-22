@@ -1,131 +1,59 @@
 #pragma once
+// Tipos do jogo (aml-psdk) e pequenos helpers, para 32 e 64 bits.
+#include <stdint.h>
+#include <cfloat>
+#include <cmath>
+#include <mod/amlmod.h>
 
-#include "stdint.h"
+#include "aml-psdk/game_sa/plugin.h"
+#include "aml-psdk/gta_base/Vector.h"
+#include "aml-psdk/gta_base/RGBA.h"
+#include "aml-psdk/gta_base/Rect.h"
+#include "aml-psdk/game_sa/entity/Placeable.h"
+#include "aml-psdk/game_sa/entity/Ped.h"
+#include "aml-psdk/game_sa/entity/Vehicle.h"
+#include "aml-psdk/game_sa/entity/Camera.h"
+#include "aml-psdk/game_sa/entity/Object.h"
+#include "aml-psdk/game_sa/engine/Sprite2d.h"
+#include "aml-psdk/game_sa/engine/Font.h"
+#include "aml-psdk/game_sa/engine/RsGlobal.h"
+#include "aml-psdk/game_sa/engine/ModelInfo.h"
+#include "aml-psdk/game_sa/other/Pools.h"
+#include "aml-psdk/game_sa/engine/OS.h"
+#include "aml-psdk/renderware/RpGeometry.h"
+#include "aml-psdk/renderware/RpAtomic.h"
+#include "aml-psdk/renderware/RpClump.h"
+#include "aml-psdk/renderware/RwFrame.h"
+#include "aml-psdk/renderware/RwMatrix.h"
+#include "aml-psdk/renderware/RwTexture.h"
+#include "aml-psdk/renderware/RwRaster.h"
 
-#include "rw/rwplcore.h"
-#include "rw/rpworld.h"
-#include "menu/MenuStructs.h"
-#include "menu/SimpleGTA.h"
-
-//#define RwV2d CVector2D
-//#define RwV3d CVector
-
-struct IntVector2D // not original
+struct IntVector2D // nao original
 {
     int32_t x, y;
 };
 
-class CMatrix
+// Equivalentes dos helpers do SimpleGTA.h de 32 bits
+inline CVector* Game_GetPosSA(CPlaceable* p)
 {
-public:
-    union
-    {
-        float f[4][4];
-        struct
-        {
-            float rx, ry, rz, rw;
-            float fx, fy, fz, fw;
-            float ux, uy, uz, uw;
-            float px, py, pz, pw;
-        };
-        struct
-        {
-            CVector      right;
-            unsigned int flags;
-            CVector      up;
-            unsigned int pad1;
-            CVector      at;
-            unsigned int pad2;
-            CVector      pos;
-            unsigned int pad3;
-        };
-        struct // RwV3d style
-        {
-            CVector      m_right;
-            unsigned int m_flags;
-            CVector      m_forward;
-            unsigned int m_pad1;
-            CVector      m_up;
-            unsigned int m_pad2;
-            CVector      m_pos;
-            unsigned int m_pad3;
-        };
-    };
+    if (p->m_matrix) return &p->m_matrix->pos;
+    return &p->m_placement.m_vPosn;
+}
+inline CMatrix* Game_GetMatSA(CPlaceable* p) { return p->m_matrix; }
 
-    void* m_pAttachedMatrix;
-    bool         m_bOwnsAttachedMatrix;
-    char         matrixpad[3];
+// Helpers do SimpleGTA.h de 32 bits que o codigo do Giroflex usa
+inline RwFrame* GetObjectParent(RwObject* obj) { return reinterpret_cast<RwFrame*>(obj->parent); }
+#ifndef RwFrameGetParent
+inline RwFrame* RwFrameGetParent(RwFrame* f) { return reinterpret_cast<RwFrame*>(f->object.parent); }
+#endif
+
+// RwTextureSetFilterMode: o aml-psdk nao declara. Wrapper seguro (se o simbolo faltar, nao faz nada).
+enum RwTextureFilterModeCompat {
+    rwFILTERNAFILTERMODE = 0, rwFILTERNEAREST = 1, rwFILTERLINEAR = 2, rwFILTERMIPNEAREST = 3,
+    rwFILTERMIPLINEAR = 4, rwFILTERLINEARMIPNEAREST = 5, rwFILTERLINEARMIPLINEAR = 6
 };
-
-
-// Simple entities
-class CSimpleTransform
+inline RwTexture* RwTextureSetFilterMode(RwTexture* tex, int mode)
 {
-public:
-    CVector pos;
-    float   heading;
-};
-class CPlaceable
-{
-protected:
-    CPlaceable();
-public:
-    char padding[4];
-    CSimpleTransform m_placement;
-    CMatrix *m_matrix;
-
-    CSimpleTransform* GetPlacement()
-    {
-        return (CSimpleTransform*)((uintptr_t)this + 4);
-    }
-    CMatrix* GetMatrix()
-    {
-        return *(CMatrix**)((uintptr_t)this + 20);
-    }
-
-    CVector* GetPosSA()
-    {
-        auto mat = *(CMatrix**)((uintptr_t)this + 20);
-        if (mat)
-        {
-            return &mat->pos;
-        }
-        return &((CSimpleTransform*)((uintptr_t)this + 4))->pos;
-    }
-    CVector* GetPosVC()
-    {
-        return (CVector*)((uintptr_t)this + 52);
-    }
-    CMatrix* GetMatSA()
-    {
-        return *(CMatrix**)((uintptr_t)this + 20);
-    }
-    CMatrix* GetMatVC()
-    {
-        return (CMatrix*)((uintptr_t)this + 4);
-    }
-    CMatrix* GetCamMatVC()
-    {
-        return (CMatrix*)this;
-    }
-};
-
-class CEntity : public CPlaceable {
-protected:
-    CEntity();  
-public:
-    union {
-        struct RwObject *m_pRwObject;
-        struct RpClump *m_pRwClump;
-        struct RpAtomic *m_pRwAtomic;
-    };
-};
-
-class CCamera : public CPlaceable {};
-class CPed : public CPlaceable {};
-class CVehicle : public CEntity {};
-class CObject : public CPlaceable {};
-
-static RwFrame* GetObjectParent(RwObject *obj) {
-    return reinterpret_cast<RwFrame *>(rwObjectGetParent(obj));
+    static auto fn = GetMainLibrarySymbol<RwTexture* (*)(RwTexture*, int)>("_Z22RwTextureSetFilterModeP9RwTexture19RwTextureFilterMode");
+    return fn ? fn(tex, mode) : tex;
 }

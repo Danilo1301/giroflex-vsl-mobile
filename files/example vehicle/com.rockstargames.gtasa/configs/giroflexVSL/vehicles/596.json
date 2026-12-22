@@ -1,0 +1,1493 @@
+{
+   "lightGroups" : [
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 2,
+         "distance" : 0.17900066077709198,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 1.0,
+         "flareTexture" : 1,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 11,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 1,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : -0.4746987521648407,
+            "z" : 1.3048945665359497
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "1_lights-6 (PMESP)" : true,
+            "1_lights-7 (PMESP 2)" : true,
+            "1_lights-8 (PMESP 3)" : true,
+            "1_lights-9 (PMESP)" : true
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 1.0,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            }
+         ],
+         "radius" : 0.5000004768371582,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : false,
+         "shadowIntensity" : 0.80000001192092896,
+         "shadowPositionX" : 0.0,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : 0.0,
+         "shadowSize" : 5.0,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : true,
+         "useNormalLEDs" : false,
+         "useSmallWhiteCorona" : false
+      },
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 2,
+         "distance" : 0.14870014786720276,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 0.34000062942504883,
+         "flareTexture" : 2,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 0
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 1,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 1,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : -0.4746987521648407,
+            "z" : 1.3048945665359497
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "10_lights-14 (PMESP 1 COR)" : true,
+            "10_lights-15 (PMESP 1 COR 2)" : true,
+            "10_lights-16 (PMESP 1 COR 3)" : true,
+            "10_lights-17 (PMESP)" : true
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 0.21000069379806519,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 110,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 255
+               },
+               "customDirection" : 3,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 5,
+                  "g" : 5,
+                  "r" : 5
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.066000096499919891,
+                  "y" : 0.11789968609809875,
+                  "z" : -0.002099999925121665
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : true
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.0053999996744096279,
+                  "y" : 0.036600008606910706,
+                  "z" : -0.0035999997053295374
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.042600035667419434,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.060600113123655319,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.07500002533197403,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.080099985003471375,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.061500117182731628,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.039000019431114197,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.00839999970048666,
+                  "y" : 0.035700004547834396,
+                  "z" : -0.00419999985024333
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 110,
+                  "b" : 255,
+                  "g" : 60,
+                  "r" : 0
+               },
+               "customDirection" : 3,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 5,
+                  "g" : 5,
+                  "r" : 5
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 0
+               },
+               "customOffset" : {
+                  "x" : -0.068400077521800995,
+                  "y" : 0.120599664747715,
+                  "z" : -0.0017999999690800905
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : true
+            }
+         ],
+         "radius" : 0.40000057220458984,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : true,
+         "shadowIntensity" : 0.029999999329447746,
+         "shadowPositionX" : 0.70999979972839355,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : -1.5699988603591919,
+         "shadowSize" : 10.0,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : true,
+         "useNormalLEDs" : false,
+         "useSmallWhiteCorona" : false
+      },
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 0,
+         "distance" : 0.17900066077709198,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 1.0,
+         "flareTexture" : 1,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 11,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 1,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : -0.23800590634346008,
+            "z" : 1.2988935708999634
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "1_lights-6 (PMESP)" : true,
+            "1_lights-7 (PMESP 2)" : true,
+            "1_lights-8 (PMESP 3)" : true,
+            "1_lights-9 (PMESP)" : true
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 1.0,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            }
+         ],
+         "radius" : 0.5000004768371582,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : false,
+         "shadowIntensity" : 0.80000001192092896,
+         "shadowPositionX" : 0.0,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : 0.0,
+         "shadowSize" : 5.0,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : false,
+         "useNormalLEDs" : false,
+         "useSmallWhiteCorona" : false
+      },
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 0,
+         "distance" : 0.14870014786720276,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 1.0,
+         "flareTexture" : 1,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 0,
+            "r" : 0
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 0,
+            "r" : 0
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 1,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 1,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : -0.23350583016872406,
+            "z" : 1.2970932722091675
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "10_lights-14 (PMESP 1 COR)" : true,
+            "10_lights-15 (PMESP 1 COR 2)" : true,
+            "10_lights-16 (PMESP 1 COR 3)" : true,
+            "10_lights-17 (PMESP)" : true
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 1.0,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customDirection" : 3,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.064500108361244202,
+                  "y" : 0.11789968609809875,
+                  "z" : -0.002099999925121665
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : true
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.010800003074109554,
+                  "y" : -0.024899993091821671,
+                  "z" : -0.002099999925121665
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.042600035667419434,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.06480010598897934,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.078000001609325409,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.07500002533197403,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.058200102299451828,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.040200024843215942,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0021000001579523087,
+                  "y" : -0.023399995639920235,
+                  "z" : -0.0024000001139938831
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customDirection" : 3,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.068400077521800995,
+                  "y" : 0.120599664747715,
+                  "z" : -0.0017999999690800905
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : true
+            }
+         ],
+         "radius" : 0.40000057220458984,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : false,
+         "shadowIntensity" : 0.80000001192092896,
+         "shadowPositionX" : 0.0,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : 0.0,
+         "shadowSize" : 5.0,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : false,
+         "useNormalLEDs" : false,
+         "useSmallWhiteCorona" : false
+      },
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 0,
+         "distance" : 0.60619968175888062,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 1.0,
+         "flareTexture" : 1,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 0
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 1,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 1,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : 2.2706112861633301,
+            "z" : 0.1043010950088501
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "2_lights-2 (PMESP 1 COR)" : true,
+            "2_lights-24 (PMESP 2)" : true,
+            "2_lights-25 (PMESP 3)" : true,
+            "2_lights-26 (PMESP)" : true,
+            "2_lights-8 (modo 1)" : false,
+            "2_lights-9 (modo 1)" : false
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 1.0,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : -0.003599999938160181,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            }
+         ],
+         "radius" : 0.45000052452087402,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : false,
+         "shadowIntensity" : 0.059999994933605194,
+         "shadowPositionX" : 0.0,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : 1.5699988603591919,
+         "shadowSize" : 1.0099802017211914,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : false,
+         "useNormalLEDs" : true,
+         "useSmallWhiteCorona" : false
+      },
+      {
+         "alwaysEnabled" : false,
+         "color1" : {
+            "a" : 160,
+            "b" : 0,
+            "g" : 0,
+            "r" : 255
+         },
+         "color2" : {
+            "a" : 160,
+            "b" : 255,
+            "g" : 60,
+            "r" : 0
+         },
+         "color3" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "coronaTexture" : 3,
+         "curve" : 0.0,
+         "direction" : 2,
+         "distance" : 0.63778793811798096,
+         "enableWithLights" : true,
+         "flareDistance" : 100.0,
+         "flareIntensity" : 1.0,
+         "flareTexture" : 1,
+         "freezeLights" : false,
+         "ledColor1Enabled" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColor2Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 0
+         },
+         "ledColor3Enabled" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "ledColorDisabled" : {
+            "a" : 255,
+            "b" : 5,
+            "g" : 5,
+            "r" : 5
+         },
+         "lightSlotId" : 0,
+         "lightbarLEDStartIndex" : 1,
+         "nearClip" : 0.0099999848753213882,
+         "normalLEDStartIndex" : 3,
+         "offset" : {
+            "x" : 0.00060000002849847078,
+            "y" : -2.2419939041137695,
+            "z" : 0.99180138111114502
+         },
+         "patternOffset" : 3,
+         "patterns" : {
+            "2_lights-2 (PMESP 1 COR)" : true,
+            "2_lights-24 (PMESP 2)" : true,
+            "2_lights-25 (PMESP 3)" : true,
+            "2_lights-26 (PMESP)" : true,
+            "2_lights-8 (modo 1)" : false,
+            "2_lights-9 (modo 1)" : false
+         },
+         "pointLightDistance" : 60.0,
+         "pointLightIntensity" : 1.0,
+         "points" : [
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            },
+            {
+               "customColor" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customDirection" : 1,
+               "customLedColor_off" : {
+                  "a" : 255,
+                  "b" : 0,
+                  "g" : 0,
+                  "r" : 0
+               },
+               "customLedColor_on" : {
+                  "a" : 255,
+                  "b" : 255,
+                  "g" : 255,
+                  "r" : 255
+               },
+               "customOffset" : {
+                  "x" : 0.0,
+                  "y" : 0.0,
+                  "z" : 0.0
+               },
+               "rotateObject" : {
+                  "axis" : 2,
+                  "directionFix" : 0.0,
+                  "object" : "[none]",
+                  "rotateAlways" : false,
+                  "speed" : 5.0
+               },
+               "useCustomColor" : false
+            }
+         ],
+         "radius" : 0.5000004768371582,
+         "renderPointLight" : false,
+         "renderShadow" : false,
+         "rotate" : false,
+         "rotateDistance" : 0.5,
+         "rotateInverse" : false,
+         "rotateSpeed" : 10.0,
+         "shadowFlipTextures" : false,
+         "shadowIntensity" : 0.050000488758087158,
+         "shadowPositionX" : 0.0,
+         "shadowPositionY" : 0.0,
+         "shadowRotation" : -1.5399988889694214,
+         "shadowSize" : 1.0099802017211914,
+         "shadowTexture" : 3,
+         "smallWhiteCoronaColor" : {
+            "a" : 255,
+            "b" : 255,
+            "g" : 255,
+            "r" : 255
+         },
+         "smallWhiteCoronaScale" : 0.30000001192092896,
+         "smallWhiteCoronaTexture" : 3,
+         "useFlare" : false,
+         "useLightbarLEDs" : false,
+         "useNormalLEDs" : true,
+         "useSmallWhiteCorona" : false
+      }
+   ],
+   "version" : "3.9.7"
+}

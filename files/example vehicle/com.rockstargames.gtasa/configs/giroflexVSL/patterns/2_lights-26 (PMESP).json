@@ -1,0 +1,148 @@
+{
+   "steps" : [
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 1, 0 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 0 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 1, 0 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 0 ],
+         "duration" : 550,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 1 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 0 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 1 ],
+         "duration" : 200,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      },
+      {
+         "customColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 0
+         },
+         "customLedColor" : {
+            "a" : 255,
+            "b" : 0,
+            "g" : 255,
+            "r" : 255
+         },
+         "data" : [ 0, 0 ],
+         "duration" : 550,
+         "useCustomColor" : false,
+         "useCustomLedColor" : false
+      }
+   ]
+}
