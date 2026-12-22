@@ -9,7 +9,6 @@
 
 std::string Menu::m_Version = "1.3.0";
 
-CVector2D Menu::m_MenuOffset = CVector2D(0, 0);
 
 std::vector<Window*> Menu::m_Windows;
 
@@ -19,20 +18,16 @@ MenuCredits* Menu::m_Credits = new MenuCredits();
 bool Menu::m_DrawCursor = false;
 
 int Menu::m_StyleId = 0;
-std::vector<MenuStyle> Menu::m_Styles = {
-    { //black
-        CRGBA(30, 30, 30),
-        CRGBA(100, 100, 100),
-        CRGBA(58, 58, 58),
-        CRGBA(0, 0, 0)
-    },
+std::vector<MenuStyle> Menu::m_Styles = { { //black
+                                              CRGBA(30, 30, 30),
+                                              CRGBA(100, 100, 100),
+                                              CRGBA(58, 58, 58),
+                                              CRGBA(0, 0, 0) },
     { //blue
         CRGBA(0, 0, 50),
         CRGBA(96, 125, 219),
         CRGBA(23, 30, 53),
-        CRGBA(54, 70, 124)
-    }
-};
+        CRGBA(54, 70, 124) } };
 
 bool Menu::m_Visible = true;
 
@@ -44,7 +39,7 @@ Window* Menu::AddWindow(const std::string& titleKey)
 
     m_Windows.push_back(window);
 
-   Log::Level(LOG_LEVEL::LOG_BOTH) << "Menu: AddWindow" << std::endl;
+    Log::Level(LOG_LEVEL::LOG_BOTH) << "Menu: AddWindow" << std::endl;
 
     return window;
 }
@@ -60,21 +55,22 @@ Window* Menu::AddWindow(const std::string& titleKey, Window* parent)
     return window;
 }
 
-Window* Menu::AddPositionWindow(Window* parent, CVector* vec, float min, float max, float addBy, std::function<void()> onChange, std::function<void()> onBack)
+Window* Menu::AddPositionWindow(
+    Window* parent, CVector* vec, float min, float max, float addBy, std::function<void()> onChange, std::function<void()> onBack)
 {
     Window* window = AddWindow("edit_position", parent);
     window->width = 200.0f;
-    window->position = { 10, 200 };
+    window->position = { 100, 200 };
     window->showPageControls = true;
 
     auto floatx = window->AddFloatRange("x", &vec->x, min, max, addBy);
-    floatx->onValueChange = [onChange]() {onChange(); };
+    floatx->onValueChange = [onChange]() { onChange(); };
 
     auto floaty = window->AddFloatRange("y", &vec->y, min, max, addBy);
-    floaty->onValueChange = [onChange]() {onChange(); };
+    floaty->onValueChange = [onChange]() { onChange(); };
 
     auto floatz = window->AddFloatRange("z", &vec->z, min, max, addBy);
-    floatz->onValueChange = [onChange]() {onChange(); };
+    floatz->onValueChange = [onChange]() { onChange(); };
 
     window->btnBack->onClick = [window, onBack]()
     {
@@ -91,12 +87,11 @@ Window* Menu::AddPositionWindow(Window* parent, CVector* vec)
 }
 
 Window* Menu::AddPosition2DWindow(Window* parent, CVector2D* vec, float min, float max, float addBy, std::function<void()> onChange)
-{   
+{
     Window* window = NULL;
-    if(parent)
+    if (parent) { window = AddWindow("edit_position", parent); }
+    else
     {
-        window = AddWindow("edit_position", parent);
-    } else {
         window = AddWindow("edit_position");
     }
     window->width = 200.0f;
@@ -104,15 +99,12 @@ Window* Menu::AddPosition2DWindow(Window* parent, CVector2D* vec, float min, flo
     window->showPageControls = true;
 
     auto floatx = window->AddFloatRange("x", &vec->x, min, max, addBy);
-    floatx->onValueChange = [onChange]() {onChange(); };
+    floatx->onValueChange = [onChange]() { onChange(); };
 
     auto floaty = window->AddFloatRange("y", &vec->y, min, max, addBy);
-    floaty->onValueChange = [onChange]() {onChange(); };
+    floaty->onValueChange = [onChange]() { onChange(); };
 
-    window->btnBack->onClick = [window]()
-    {
-        window->GoToPrevWindow();
-    };
+    window->btnBack->onClick = [window]() { window->GoToPrevWindow(); };
 
     return window;
 }
@@ -128,12 +120,12 @@ static int colormenu_b = 0;
 static int colormenu_a = 0;
 
 std::vector<CRGBA> colors = {
-    {255, 0, 0, 255},
-    {0, 0, 255, 255},
-    {255, 255, 255, 255},
-    {255, 255, 0, 255},
-    {0, 255, 0, 255},
-    {0, 0, 0, 255},
+    { 255, 0, 0, 255 },
+    { 0, 0, 255, 255 },
+    { 255, 255, 255, 255 },
+    { 255, 255, 0, 255 },
+    { 0, 255, 0, 255 },
+    { 0, 0, 0, 255 },
 };
 
 Window* Menu::AddColorMenu(Window* parent, CRGBA* color, std::function<void()> onValueChange)
@@ -153,24 +145,42 @@ Window* Menu::AddColorMenu(Window* parent, CRGBA* color, std::function<void()> o
     auto option_b = window->AddIntRange("b", &colormenu_b, 0, 255, 1);
     auto option_a = window->AddIntRange("a", &colormenu_a, 0, 255, 1);
 
-    option_r->onValueChange = [color, onValueChange]() { color->r = colormenu_r; onValueChange(); };
-    option_g->onValueChange = [color, onValueChange]() { color->g = colormenu_g; onValueChange(); };
-    option_b->onValueChange = [color, onValueChange]() { color->b = colormenu_b; onValueChange(); };
-    option_a->onValueChange = [color, onValueChange]() { color->a = colormenu_a; onValueChange(); };
+    option_r->onValueChange = [color, onValueChange]()
+    {
+        color->r = colormenu_r;
+        onValueChange();
+    };
+    option_g->onValueChange = [color, onValueChange]()
+    {
+        color->g = colormenu_g;
+        onValueChange();
+    };
+    option_b->onValueChange = [color, onValueChange]()
+    {
+        color->b = colormenu_b;
+        onValueChange();
+    };
+    option_a->onValueChange = [color, onValueChange]()
+    {
+        color->a = colormenu_a;
+        onValueChange();
+    };
 
     auto selectColor = window->AddButton("edit_color", GetStyle()->COLOR_BUTTON_DEFAULT);
-    selectColor->onClick = [window, color]() {
+    selectColor->onClick = [window, color]()
+    {
         auto window2 = AddWindow("edit_color", window);
         window2->width = 200.0f;
         window2->position = { 10, 200 };
         window2->showPageControls = true;
 
-        for(int i = 0; i < colors.size(); i++)
+        for (int i = 0; i < colors.size(); i++)
         {
             auto button = window2->AddButton("value", colors[i]);
             button->text->num1 = i;
 
-            button->onClick = [color, window2, i]() {         
+            button->onClick = [color, window2, i]()
+            {
                 color->r = colors[i].r;
                 color->g = colors[i].g;
                 color->b = colors[i].b;
@@ -180,21 +190,15 @@ Window* Menu::AddColorMenu(Window* parent, CRGBA* color, std::function<void()> o
                 colormenu_g = color->g;
                 colormenu_b = color->b;
                 colormenu_a = color->a;
-                
+
                 window2->GoToPrevWindow();
             };
         }
 
-        window2->btnBack->onClick = [window2]()
-        {
-            window2->GoToPrevWindow();
-        };
+        window2->btnBack->onClick = [window2]() { window2->GoToPrevWindow(); };
     };
 
-    window->btnBack->onClick = [window]()
-    {
-        window->GoToPrevWindow();
-    };
+    window->btnBack->onClick = [window]() { window->GoToPrevWindow(); };
 
     return window;
 }
@@ -210,7 +214,7 @@ Window* Menu::AddConfirmWindow(Window* parent, const std::string& textKey, std::
 
     Window* window = AddWindow("info", parent);
     window->width = 200.0f;
-    window->position = { screenSize.x/2 - window->width/2, 200 };
+    window->position = { screenSize.x / 2 - window->width / 2, 200 };
 
     window->AddText(textKey);
 
@@ -263,16 +267,17 @@ void Menu::Update(int dt)
         if (m_Windows[i]->canBeRemoved) RemoveWindow(m_Windows[i]);
     }
 
-    if(!m_Visible) return;
+    if (!m_Visible) return;
 
     //popup
     m_PopUp->timeLeft -= dt;
     if (m_PopUp->timeLeft < 0) m_PopUp->timeLeft = 0;
 
     //credits
-    if(m_Credits->time > 0) {
+    if (m_Credits->time > 0)
+    {
         m_Credits->timeElapsed += dt;
-        if(m_Credits->timeElapsed >= m_Credits->time)
+        if (m_Credits->timeElapsed >= m_Credits->time)
         {
             m_Credits->timeElapsed = 0;
             m_Credits->time = 0;
@@ -320,18 +325,18 @@ static void DrawMenu()
         float boxW = 300;
         float hoxH = 50;
 
-        float x = screenSize.x/2 - boxW/2;
+        float x = screenSize.x / 2 - boxW / 2;
         float y = 80;
 
         unsigned char alpha = 255;
 
-        if(m_Credits->timeElapsed >= 0 && m_Credits->timeElapsed < m_Credits->fadeTime)
+        if (m_Credits->timeElapsed >= 0 && m_Credits->timeElapsed < m_Credits->fadeTime)
         {
             float in = ((float)m_Credits->fadeTime - (float)m_Credits->timeElapsed) / (float)m_Credits->fadeTime;
             alpha = 255 - ucharIntensity(255, in);
             //Log::Level(LOG_LEVEL::LOG_BOTH) << "in: " << in << std::endl;
         }
-        if(m_Credits->timeElapsed >= m_Credits->time - m_Credits->fadeTime && m_Credits->timeElapsed <= m_Credits->time)
+        if (m_Credits->timeElapsed >= m_Credits->time - m_Credits->fadeTime && m_Credits->timeElapsed <= m_Credits->time)
         {
             float out = ((float)m_Credits->time - (float)m_Credits->timeElapsed) / (float)m_Credits->fadeTime;
             alpha = ucharIntensity(255, out);
@@ -344,7 +349,7 @@ static void DrawMenu()
 
         OldMenu::Box({ x, y }, { boxW, hoxH }, boxColor, Localization::Get(m_Credits->key), textColor);
     }
-    
+
     //cursor
     if (Menu::m_DrawCursor)
     {
@@ -369,7 +374,7 @@ void Menu::RemoveWindow(Window* window)
 
 void Menu::RemoveAllWindows()
 {
-    for(auto window : m_Windows) window->canBeRemoved = true;
+    for (auto window : m_Windows) window->canBeRemoved = true;
 }
 
 MenuStyle* Menu::GetStyle()

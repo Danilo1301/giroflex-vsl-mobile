@@ -1,8 +1,8 @@
 # Giroflex VSL
 
-[English version](README_EN.md)
+Mod de giroflex e sirenes para GTA SA Mobile, em 32 e 64 bits.
 
-Mod de giroflex e sirenes para GTA San Andreas Mobile, em 32 e 64 bits.
+> EN: [English version](README_EN.md)
 
 ## Libs necessárias
 
@@ -16,16 +16,14 @@ Github: https://github.com/Danilo1301/menu-szk/releases
 Necessário para ter som (sirenes, buzina e rádio).
 Github: https://github.com/AndroidModLoader/BASSMod/releases
 
-### SA Utils (libSAUtils.so), versão recomendada 1.6
-Opcional. Adiciona o modo de edição da posição do menu nas opções do jogo.
-Disponível no Discord do AML
-
 A partir da versão 4.0.0 o mod **não precisa mais do CLEO**.
 
 ## Como instalar
 
-1. Baixe o .zip do mod em [Releases](https://github.com/Danilo1301/giroflex-vsl-mobile/releases)
-2. Dentro do .zip, copie a pasta `com.rockstargames.gtasa` para onde fica sua data (em `Android/data/`, por exemplo)
+1. Certifique-se de ter instalado o apk GTA SA AML 1.4.0 (2.00 ou 2.10) (disponível no Discord do AML), além de uma data da internet ou apenas OBB
+2. Baixe o .zip do mod em [Releases](https://github.com/Danilo1301/giroflex-vsl-mobile/releases) (pode vir com o nome `GiroflexVSL-4.0.0.zip`, por exemplo)
+3. Dentro do .zip, copie a pasta `com.rockstargames.gtasa` para onde fica sua data (em `Android/data/`, por exemplo)
+4. Instale os arquivos opcionais da pasta `(optional)` dentro do zip
 
 ### Atualizando de uma versão antiga
 
@@ -36,15 +34,14 @@ A partir da versão 4.0.0 o mod **não precisa mais do CLEO**.
 
 Entre em um veículo.
 
-- **Menu do mod**: abra pelo celular (arraste de cima para baixo) e toque em "Adaptar giroflex"
-- **Ligar/desligar as luzes**: segure os "botões imaginários" 5 e 6 ([exemplo](https://imgur.com/gA8Lfvt)) por 0,5s
-- **Painel de áudio**: segure os botões 5 e 9 ([exemplo](https://imgur.com/LLddMfg)) por 0,5s
+- **Menu do mod**: abra pelo celular (arraste de baixo para cima) e toque em "Adaptar giroflex"
+- **Ligar/desligar as luzes**: segure os "botões imaginários" 5 e 6 ([exemplo](https://raw.githubusercontent.com/Danilo1301/static-archives/refs/heads/main/GTA/screen_imaginary_buttons.png)) por 0,5s
+- **Painel de áudio**: segure os botões 5 e 9 ([exemplo](https://raw.githubusercontent.com/Danilo1301/static-archives/refs/heads/main/GTA/screen_imaginary_buttons.png)) por 0,5s, ou abra pelo celular, com o nome "Giroflex panel"
 
 ## Extras (pasta `(optional)` do .zip)
 
 | Arquivo | O que é |
 | --- | --- |
-| `ARQUIVO PARA AS LUZES PARAR DE SUMIR AS VEZES.zip` | Config do fastman92 limit adjuster. Copie a `com.rockstargames.gtasa` dele para a sua (faça backup do seu `.ini` antes) |
 | `example vehicle.zip` | 2 veículos já adaptados. As configs estão em `com.rockstargames.gtasa/mods/data`. Não copie as libs `.so` dele, que são antigas |
 | `mute original siren.zip` | `GENRL.osw` com a sirene original muda. Faça backup do seu antes |
 | `mute original siren (raw audio).zip` | Só os áudios mudos, para você colocar no seu `GENRL.osw` |
@@ -68,8 +65,6 @@ Os textos ficam em `mods/data/localization/giroflexVSL/` (`english.ini`, `portug
 
 **Mensagem pedindo para apagar o script antigo**: apague o `GiroflexVSL.csa` no caminho que a mensagem mostra.
 
-**Menu fora de posição**: com o SAUtils, ative o modo de edição em Opções > Mods Settings.
-
 **Luzes tortas ou giradas para o lado**: acontece com o `libJPatch.so` com `PS2CoronaRotation` ativado. Coloque `PS2CoronaRotation=0` no .ini dele.
 
 ## Tutoriais de adaptação
@@ -84,10 +79,11 @@ Gravados em versões anteriores do mod, então algumas pastas e menus podem esta
 ## Links
 
 - [Changelog](docs/CHANGELOG.md)
-- [Discord](https://discord.gg/mkCDRf4zJA)
+- [Discord](https://discord.gg/n3PGWaGueu)
 
 ## Créditos
 
 - Feito com [AML](https://github.com/RusJJ/AndroidModLoader)
 - Base do projeto: [CLEOMod](https://github.com/AndroidModLoader/GTA_CLEOMod)
-- [Ícone de sirene](https://www.vecteezy.com/vector-art/5728560-alarm-light-siren-solid-icon-vector-illustration-logo-template-suitable-for-many-purposes) e [ícone de config](https://www.flaticon.com/free-icon/config_8053573)
+- Adaptação para 64 bits feita por CORINGAHACKERTVOFICIAL
+- Atualizações extras feitas por SAPMMODS e CapTwilight007

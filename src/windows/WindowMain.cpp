@@ -23,7 +23,7 @@ void WindowMain::Create(Vehicle* vehicle)
     Log::Level(LOG_LEVEL::LOG_BOTH) << "WindowMain: Create for modelId " << modelId << std::endl;
 
     auto window = m_Window = Menu::AddWindow("about");
-    window->position = CVector2D(80, 200);
+    window->position = CVector2D(300, 150);
 
     auto text_id = window->AddText("vehicle_id");
     text_id->text->num1 = m_ModelId;
@@ -40,22 +40,13 @@ void WindowMain::Create(Vehicle* vehicle)
     */
 
     auto button_add = window->AddButton("giroflex");
-    button_add->onClick = [window]()
-    {
-        WindowLightGroups::Create(window);
-    };
+    button_add->onClick = [window]() { WindowLightGroups::Create(window); };
 
     auto button_settings = window->AddButton("options");
-    button_settings->onClick = [window]()
-    {
-        WindowSettings::Create(window);
-    };
+    button_settings->onClick = [window]() { WindowSettings::Create(window); };
 
     auto button_close = window->AddButton("close", CRGBA(170, 70, 70));
-    button_close->onClick = []()
-    {
-        WindowMain::Remove();
-    };
+    button_close->onClick = []() { WindowMain::Remove(); };
 }
 
 void WindowMain::Remove()

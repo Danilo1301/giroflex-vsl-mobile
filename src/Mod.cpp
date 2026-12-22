@@ -21,7 +21,7 @@
 #include <mod/logger.h>
 #include <mod/config.h>
 
-extern CVector2D *m_vecCachedPos;
+extern CVector2D* m_vecCachedPos;
 
 #define STR_(x) #x
 #define STR(x) STR_(x)
@@ -31,7 +31,6 @@ float Mod::m_DeltaTime = 0.0f;
 
 bool canTurnSirenOn = true;
 bool canTurnPanelOn = true;
-
 
 void Mod::Update(int dt)
 {
@@ -51,7 +50,7 @@ void Mod::Update(int dt)
     Vehicles::TryFindNewVehicles();
 
     Vehicles::Update(dt);
-    
+
     //SoundPanelSystem::Update(dt);
 
     //Log::Level(LOG_LEVEL::LOG_UPDATE) << "Menu" << std::endl;
@@ -60,15 +59,12 @@ void Mod::Update(int dt)
 
     //Log::Level(LOG_LEVEL::LOG_UPDATE) << "WindowSettings/SoundPanel" << std::endl;
 
-    WindowSettings::Update(dt);
-    WindowSettings::Draw();
-    
     WindowSoundPanel::Draw();
     WindowSoundPanel::Update(dt);
 
     WindowPanel::Update();
     WindowPanel::Draw();
-    
+
     //Log::Level(LOG_LEVEL::LOG_UPDATE) << "Menu/Input/Widgets" << std::endl;
 
     Menu::Draw();
@@ -82,15 +78,13 @@ void Mod::Update(int dt)
 
     //check old giroflex.csa
     //theres a bug when displaying two popups at same time (when theres two .csa files)
-    
+
     //Log::Level(LOG_LEVEL::LOG_BOTH) << "Check 1 '" + std::string("/storage/emulated/0/cleo/sa/giroflex.csa") + "'" << std::endl;
     //Log::Level(LOG_LEVEL::LOG_BOTH) << "Check 2 '" + std::string("/storage/emulated/0/Android/data/" + std::string(aml->GetCurrentGame()) + "/giroflex.csa") + "'" << std::endl;
     if (!ModConfig::IgnoreOldModVersionMessage)
     {
-        if (
-            ModConfig::FileExists("/storage/emulated/0/cleo/sa/giroflex.csa") ||
-            ModConfig::FileExists("/storage/emulated/0/Android/data/" + std::string(aml->GetCurrentGame()) + "/giroflex.csa")
-            )
+        if (ModConfig::FileExists("/storage/emulated/0/cleo/sa/giroflex.csa") ||
+            ModConfig::FileExists("/storage/emulated/0/Android/data/" + std::string(aml->GetCurrentGame()) + "/giroflex.csa"))
         {
             //Log::Level(LOG_LEVEL::LOG_BOTH) << "Found" << std::endl;
             Menu::ShowPopup("remove_old_cleo", 0, 0, 1000);
@@ -110,11 +104,9 @@ void Mod::Update(int dt)
         Draw::DrawText("value", dt, 0, CVector2D(20, 340), CRGBA(255, 255, 0));
         Draw::DrawText("value", Vehicles::m_CoronasToRender.size(), 0, CVector2D(20, 360), CRGBA(255, 255, 0));
         //Draw::DrawText("value", Input::GetTouchIdPressTime(6), 0, CVector2D(20, 400), CRGBA(255, 255, 0));
-
-        //Draw::DrawText("value_pair", (int)Menu::m_MenuOffset.x, (int)Menu::m_MenuOffset.y, CVector2D(20, 320), CRGBA(255, 255, 0));
     }
 
-    if(!Menu::m_Credits->hasShownCredits)
+    if (!Menu::m_Credits->hasShownCredits)
     {
         //Menu::ShowCredits("about", 5000);
     }
@@ -147,7 +139,8 @@ void Mod::ProcessMenuButtons(int dt)
             }
         }
     }
-    else {
+    else
+    {
         canTurnSirenOn = true;
     }
 
@@ -165,16 +158,18 @@ void Mod::ProcessMenuButtons(int dt)
                     canTurnPanelOn = false;
 
                     WindowSelectPanel::Create();
-                    
+
                     //WindowPanel::Toggle(!WindowPanel::Visible);
                 }
             }
-            else {
+            else
+            {
                 Menu::ShowPopup("need_vehicle", 0, 0, 1000);
             }
         }
     }
-    else {
+    else
+    {
         canTurnPanelOn = true;
     }
 }
@@ -195,14 +190,22 @@ void Mod::OpenMainMenu()
     WindowMain::Create(vehicle);
 }
 
+void Mod::OpenSelectPanelMenu()
+{
+    if (!Globals::IsPlayerInAnyVehicle())
+    {
+        Menu::ShowPopup("need_vehicle", 0, 0, 1000);
+        return;
+    }
+
+    WindowSelectPanel::Create();
+}
+
 void Mod::ProcessTestMenuButtons(int dt)
 {
     //test menu, 5 and 6
     if (Input::GetTouchIdState(6) && Input::GetTouchIdState(5))
     {
-        if (Input::GetTouchIdPressTime(6) > 500)
-        {
-            WindowTest::Create();
-        }
+        if (Input::GetTouchIdPressTime(6) > 500) { WindowTest::Create(); }
     }
 }

@@ -9,9 +9,11 @@
 #include "ModConfig.h"
 #include "Globals.h"
 #include "Vehicles.h"
+#include "FastmanFix.h"
 #include "VehicleDummy.h"
 
 #include "windows/WindowSettings.h"
+#include "windows/WindowSelectPanel.h"
 
 #include "Driver.h"
 #include "Localization.h"
@@ -78,12 +80,10 @@ uint32_t* m_snTimeInMilliseconds;
 
 // ---------------------------------------
 
-ConfigEntry* cfgMenuOffsetX = NULL;
 ConfigEntry* cfgTimeBetweenPatterns = NULL;
 
 void SaveCfg()
 {
-    cfgMenuOffsetX->SetInt((int)Menu::m_MenuOffset.x);
     cfgTimeBetweenPatterns->SetInt(Patterns::m_TimeBetweenPatterns);
 
     cfg->Save();
@@ -148,23 +148,6 @@ std::string CheckModVersion(std::vector<std::string> GUIDs, std::vector<std::str
         }
     }
     return "";
-}
-
-//---------------------------------------------------------------------------------------------------
-//test
-
-const char* optionsGiroflexEditMode[] = { "OFF", "ON" }; // trocados pelo idioma no OnModLoad
-void OnGiroflexEditModeChanged(int oldVal, int newVal, void* data)
-{
-    Log::Level(LOG_LEVEL::LOG_BOTH) << "OnGiroflexEditModeChanged - changed to " << newVal << std::endl;
-
-    if (newVal == 1) { WindowSettings::ToggleEditScreenPos(true); }
-    else
-    {
-        WindowSettings::ToggleEditScreenPos(false);
-
-        SaveCfg();
-    }
 }
 
 //---------------------------------------------------------------------------------------------------
@@ -253,10 +236,8 @@ extern "C" void OnModPreLoad()
 
 extern "C" void OnModLoad()
 {
-    cfgMenuOffsetX = cfg->Bind("menu_offset_x", -195, "General");
     cfgTimeBetweenPatterns = cfg->Bind("time_between_patterns", Patterns::m_TimeBetweenPatterns, "General");
 
-    Menu::m_MenuOffset.x = (float)cfgMenuOffsetX->GetInt();
     Patterns::m_TimeBetweenPatterns = cfgTimeBetweenPatterns->GetInt();
 
     cfg->Bind("Author", "", "About")->SetString("Danilo1301");
@@ -301,20 +282,6 @@ extern "C" void OnModLoad()
     else
     {
         Log::Level(LOG_LEVEL::LOG_BOTH) << "SAUtils loaded" << std::endl;
-
-        // o SAUtils guarda os ponteiros: precisam ser static
-        static std::string editModeLabel = Localization::Get("edit_mode");
-        static std::string offLabel = Localization::Get("off"), onLabel = Localization::Get("on");
-        optionsGiroflexEditMode[0] = offLabel.c_str();
-        optionsGiroflexEditMode[1] = onLabel.c_str();
-
-        sautils->AddClickableItem(eTypeOfSettings::SetType_Mods,
-            editModeLabel.c_str(),
-            0,
-            0,
-            (int)(sizeof(optionsGiroflexEditMode) / sizeof(optionsGiroflexEditMode[0])) - 1,
-            optionsGiroflexEditMode,
-            OnGiroflexEditModeChanged);
 
         if (aml->HasModOfVersion("net.rusjj.gtasa.utils", "1.4.0"))
         {
@@ -416,7 +383,15 @@ extern "C" void OnModLoad()
 
     // um tick por frame, dentro dos scripts do jogo (era o loop do .csa)
     menuSZK->onScriptProcess->Add([](unsigned int) { Driver::Process(); });
-    menuSZK->AddCellphoneScript(Localization::Get("cellphone_menu"), ModConfig::GetConfigFolder() + "/assets/cellphone_icon.png", [] { Mod::OpenMainMenu(); });
+
+    menuSZK->AddCellphoneScript(
+        Localization::Get("cellphone_menu"), ModConfig::GetConfigFolder() + "/assets/cellphone_icon.png", [] { Mod::OpenMainMenu(); });
+
+    menuSZK->AddCellphoneScript(Localization::Get("cellphone_menu_selectpanel"),
+        ModConfig::GetConfigFolder() + "/assets/cellphone_icon.png",
+        [] { Mod::OpenSelectPanelMenu(); });
+
     menuSZK->LogOnScreen("GiroflexVSL " + std::string(Mod::m_Version) + " (by Danilo1301)");
     WarnOldScript();
+    if (FastmanFix::Apply()) menuSZK->LogOnScreen(Localization::Get("fastman_fixed"), ScreenLogType::Special, 15000);
 }

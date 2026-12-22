@@ -56,7 +56,9 @@ CVector2D Input::GetScreenSize()
 
 CVector2D Input::GetGTAScreenSize()
 {
-    return { 1030.0f, 448.0f };
+    // 448 de altura e largura na proporcao do aparelho
+    const CVector2D screen = GetScreenSize();
+    return { 448.0f * screen.x / screen.y, 448.0f };
 }
 
 CVector2D Input::GetTouchPos()

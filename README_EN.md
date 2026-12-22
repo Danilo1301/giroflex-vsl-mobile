@@ -1,8 +1,8 @@
 # Giroflex VSL
 
-[Versão em português](README.md)
+Emergency lights and siren mod for GTA SA Mobile, 32 and 64 bits.
 
-Police lightbar and siren mod for GTA San Andreas Mobile, 32 and 64 bits.
+> PT-BR: [Versão em portugues](README.md)
 
 ## Required libs
 
@@ -16,16 +16,14 @@ Github: https://github.com/Danilo1301/menu-szk/releases
 Needed for sound (sirens, horn and radio).
 Github: https://github.com/AndroidModLoader/BASSMod/releases
 
-### SA Utils (libSAUtils.so), recommended version 1.6
-Optional. Adds the menu position edit mode to the game options.
-Available on the AML Discord
-
 Since version 4.0.0 the mod **no longer needs CLEO**.
 
 ## How to install
 
-1. Download the mod .zip from [Releases](https://github.com/Danilo1301/giroflex-vsl-mobile/releases)
-2. Inside the .zip, copy the `com.rockstargames.gtasa` folder to where your data is (`Android/data/`, for example)
+1. Make sure you have the GTA SA AML 1.4.0 apk installed (2.00 or 2.10) (available on the AML Discord), plus game data downloaded from the internet, or just the OBB
+2. Download the mod .zip from [Releases](https://github.com/Danilo1301/giroflex-vsl-mobile/releases) (it may be named `GiroflexVSL-4.0.0.zip`, for example)
+3. Inside the .zip, copy the `com.rockstargames.gtasa` folder to where your data is (`Android/data/`, for example)
+4. Install the optional files from the `(optional)` folder inside the zip
 
 ### Updating from an old version
 
@@ -36,15 +34,14 @@ Since version 4.0.0 the mod **no longer needs CLEO**.
 
 Get in a vehicle.
 
-- **Mod menu**: open it from the cellphone (swipe from top to bottom) and tap "Giroflex setup"
-- **Lights on/off**: hold the "imaginary buttons" 5 and 6 ([example](https://imgur.com/gA8Lfvt)) for 0.5s
-- **Audio panel**: hold buttons 5 and 9 ([example](https://imgur.com/LLddMfg)) for 0.5s
+- **Mod menu**: open it from the cellphone (swipe from bottom to top) and tap "Giroflex setup"
+- **Lights on/off**: hold the "imaginary buttons" 5 and 6 ([example](https://raw.githubusercontent.com/Danilo1301/static-archives/refs/heads/main/GTA/screen_imaginary_buttons.png)) for 0.5s
+- **Audio panel**: hold buttons 5 and 9 ([example](https://raw.githubusercontent.com/Danilo1301/static-archives/refs/heads/main/GTA/screen_imaginary_buttons.png)) for 0.5s, or open it from the cellphone, under the name "Giroflex panel"
 
 ## Extras (`(optional)` folder in the .zip)
 
 | File | What it is |
 | --- | --- |
-| `ARQUIVO PARA AS LUZES PARAR DE SUMIR AS VEZES.zip` | fastman92 limit adjuster config, to stop the lights from disappearing sometimes. Copy its `com.rockstargames.gtasa` into yours (back up your `.ini` first) |
 | `example vehicle.zip` | 2 vehicles already adapted. The configs are in `com.rockstargames.gtasa/mods/data`. Do not copy its `.so` libs, they are old |
 | `mute original siren.zip` | `GENRL.osw` with the original siren muted. Back up yours first |
 | `mute original siren (raw audio).zip` | Only the silent audio files, to put into your own `GENRL.osw` |
@@ -68,8 +65,6 @@ Texts are in `mods/data/localization/giroflexVSL/` (`english.ini`, `portuguese-b
 
 **Message asking to delete the old script**: delete `GiroflexVSL.csa` at the path shown in the message.
 
-**Menu out of place**: with SAUtils, turn on the edit mode in Options > Mods Settings.
-
 **Tilted lights**: happens with `libJPatch.so` with `PS2CoronaRotation` enabled. Set `PS2CoronaRotation=0` in its .ini.
 
 ## Adaptation tutorials
@@ -84,10 +79,11 @@ Recorded with earlier versions of the mod, so some folders and menus may look di
 ## Links
 
 - [Changelog](docs/CHANGELOG.md) (in Portuguese)
-- [Discord](https://discord.gg/mkCDRf4zJA)
+- [Discord](https://discord.gg/n3PGWaGueu)
 
 ## Credits
 
 - Made with [AML](https://github.com/RusJJ/AndroidModLoader)
 - Project base: [CLEOMod](https://github.com/AndroidModLoader/GTA_CLEOMod)
-- [Siren icon](https://www.vecteezy.com/vector-art/5728560-alarm-light-siren-solid-icon-vector-illustration-logo-template-suitable-for-many-purposes) and [config icon](https://www.flaticon.com/free-icon/config_8053573)
+- 64-bit port by CORINGAHACKERTVOFICIAL
+- Extra updates by SAPMMODS and CapTwilight007

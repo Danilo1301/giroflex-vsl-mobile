@@ -52,8 +52,6 @@ class Menu {
 public:
 	static std::string m_Version;
 
-	static CVector2D m_MenuOffset;
-
 	static std::vector<Window*> m_Windows;
 
 	static MenuPopup* m_PopUp;

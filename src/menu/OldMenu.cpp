@@ -18,13 +18,13 @@ namespace
     std::string Px(float value) { return std::to_string((int)std::lround(value)) + "px"; }
 }
 
-// Tela de 448 de altura, escala igual nos dois eixos e o ajuste horizontal Menu::m_MenuOffset
+// Tela de 448 de altura, escala igual nos dois eixos a partir do canto superior esquerdo
 void OldMenu::GetScreenRect(CVector2D pos, CVector2D size, CVector2D& screenPos, CVector2D& screenSize)
 {
     const CVector2D screen = Input::GetScreenSize();
     const float scale = screen.y / 448.0f;
 
-    screenPos = CVector2D((pos.x + Menu::m_MenuOffset.x - 320.0f) * scale + screen.x / 2.0f, pos.y * scale);
+    screenPos = CVector2D(pos.x * scale, pos.y * scale);
     screenSize = CVector2D(size.x * scale, size.y * scale);
 }
 

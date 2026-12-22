@@ -228,9 +228,12 @@ static void RenderCoronas()
 
 static void DrawItems()
 {
+    // os opcodes de desenho usam 640 de largura centralizados: a borda esquerda fica num x negativo
+    const float left = (640.0f - Input::GetGTAScreenSize().x) / 2.0f;
+
     for (const DrawItem* item : Draw::m_DrawItems)
     {
-        float x = item->pos.x + item->size.x / 2.0f + Menu::m_MenuOffset.x;
+        float x = left + item->pos.x + item->size.x / 2.0f;
         float y = item->pos.y + item->size.y / 2.0f;
         const int r = item->color.r, g = item->color.g, b = item->color.b, a = item->color.a;
 
