@@ -10,7 +10,7 @@ Before installing the mod, you need [AML (AndroidModLoader)](https://github.com/
 
 ### MenuSZK (libmenuSZK), recommended version 2.2.0
 Required. Provides the menus, widgets and sounds.
-Github: https://github.com/Danilo1301/menu-szk/releases
+Github: https://github.com/Danilo1301/menu-szk
 
 ### BASS Mod (libBASSMod.so), recommended version 1.0.0.0
 Needed for sound (sirens, horn and radio).
